@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Chinna ✨ Hello 2027</title>
+<meta name="description" content="A little something made just for Chinna.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fff8ef">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<div id="floaties" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="hud" aria-label="Stars collected">
+  <span data-k="jar">★</span><span data-k="scratch">★</span><span data-k="year">★</span><span data-k="promise">★</span>
+</div>
+<button id="soundBtn" aria-label="Sound on or off" title="Sound">♪</button>
+<div id="buddy">
+  <button id="buddyBtn" aria-label="Twinkle, your guide">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M50 6 L61 36 L93 38 L68 58 L77 90 L50 72 L23 90 L32 58 L7 38 L39 36 Z" fill="#ffe08a" stroke="#f5b94a" stroke-width="5" stroke-linejoin="round"/>
+      <ellipse class="buddy-eye" cx="41" cy="49" rx="3.6" ry="5" fill="#5b4a6b"/>
+      <ellipse class="buddy-eye" cx="59" cy="49" rx="3.6" ry="5" fill="#5b4a6b"/>
+      <path d="M43 59 Q50 66 57 59" fill="none" stroke="#5b4a6b" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="34" cy="57" r="4.5" fill="#ff9ebb" opacity=".7"/><circle cx="66" cy="57" r="4.5" fill="#ff9ebb" opacity=".7"/>
+    </svg>
+  </button>
+  <p id="bubble" aria-live="polite"></p>
+</div>
+
+<!-- ───────── Scene 1 · the envelope ───────── -->
+<section id="gate">
+  <div class="gate-inner">
+    <p class="gate-hey">Hey Chinna! <span class="wobble">💕</span></p>
+    <p class="gate-sub">Nak unna telivi vaadi chesina oka chinna gift ee year end ayye lopu... </p>
+
+    <button class="envelope" id="envelope" aria-label="Press and hold to open your surprise">
+      <span class="env-back"></span>
+      <span class="env-letter">
+        <span class="env-letter-line">for Chinna</span>
+        <span class="env-letter-heart">✦</span>
+        <span class="env-letter-small">warning:<br>contains feelings</span>
+      </span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="env-seal">★</span>
+    </button>
+
+    <button class="btn btn-hold" id="openBtn"><span class="fill"></span><span class="label">Press &amp; hold to open 💌</span></button>
+    <p class="gate-tip" id="gateTip">Ah seal melt ayye varaku hold chey raa , intha kastapadi chesa koncham anna efforts pettu</p>
+  </div>
+</section>
+
+<main id="journey" hidden>
+
+  <!-- ───────── Scene 2 · a little thank you ───────── -->
+  <section id="thanks" class="scene">
+    <span class="sticker s1" aria-hidden="true">🎉</span>
+    <span class="sticker s2" aria-hidden="true">⭐</span>
+    <span class="sticker s3" aria-hidden="true">😎</span>
+    <div class="thanks-card paper">
+      <span class="tape tape-pink"></span>
+      <p class="typed typed-small" id="type1" aria-label="Before we step into 2027, I have to say something."></p>
+      <p class="typed typed-big" id="type2" aria-label="Thank you for being a part of my 2026, Chinna."></p>
+    </div>
+    <a class="scroll-cue" id="cue" href="#jar">keep scrolling <span>↓</span></a>
+  </section>
+😉
+  <!-- ───────── Scene 3 · 2026 was special ───────── -->
+  <section id="jar" class="scene">
+    <h2 class="title reveal">2026 was <em>special</em></h2>
+    <p class="lead reveal">I saved up a jar of thank-yous all year.<br>Koncham athi ga undi kadha parledhu le apud apude ga 😉</p>
+
+    <div class="jar-wrap reveal">
+      <button class="jar" id="jarBtn" aria-label="Pull a note out of the jar">
+        <svg viewBox="0 0 200 240" role="img" aria-hidden="true">
+          <g id="jarNotes">
+            <rect class="jn" x="62"  y="188" width="38" height="24" rx="4" fill="#ffc8dd" transform="rotate(-12 81 200)"/>
+            <rect class="jn" x="100" y="190" width="38" height="24" rx="4" fill="#bde0fe" transform="rotate(10 119 202)"/>
+            <rect class="jn" x="74"  y="162" width="38" height="24" rx="4" fill="#fdf0b5" transform="rotate(18 93 174)"/>
+            <rect class="jn" x="104" y="160" width="38" height="24" rx="4" fill="#cdb4db" transform="rotate(-20 123 172)"/>
+            <rect class="jn" x="60"  y="136" width="38" height="24" rx="4" fill="#caf0d8" transform="rotate(-6 79 148)"/>
+            <rect class="jn" x="98"  y="130" width="38" height="24" rx="4" fill="#ffc8dd" transform="rotate(24 117 142)"/>
+            <rect class="jn" x="70"  y="106" width="38" height="24" rx="4" fill="#bde0fe" transform="rotate(-22 89 118)"/>
+            <rect class="jn" x="100" y="98"  width="38" height="24" rx="4" fill="#fdf0b5" transform="rotate(8 119 110)"/>
+          </g>
+          <path d="M50 62 Q50 48 64 48 H136 Q150 48 150 62 V205 Q150 226 129 226 H71 Q50 226 50 205 Z" fill="rgba(189,224,254,.32)" stroke="#8fbde6" stroke-width="3.5"/>
+          <path d="M62 70 Q60 120 63 190" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+          <rect x="60" y="32" width="80" height="18" rx="4" fill="rgba(189,224,254,.5)" stroke="#8fbde6" stroke-width="3"/>
+          <rect x="52" y="10" width="96" height="26" rx="8" fill="#cdb4db" stroke="#a98bc0" stroke-width="3"/>
+          <path d="M150 40 q22 6 14 30" fill="none" stroke="#ff8fab" stroke-width="2.5"/>
+          <g transform="rotate(12 166 84)">
+            <rect x="140" y="70" width="52" height="28" rx="5" fill="#fff8ef" stroke="#ff8fab" stroke-width="2.5"/>
+            <text x="166" y="89" text-anchor="middle" font-family="Caveat, cursive" font-size="15" font-weight="700" fill="#5b4a6b">thank-yous</text>
+          </g>
+        </svg>
+      </button>
+      <p class="jar-count" id="jarCount">tap the jar · 0 / 8</p>
+    </div>
+
+    <div class="board" id="board" aria-live="polite"></div>
+  </section>
+
+  <!-- ───────── the little album ───────── -->
+  <section id="album" class="scene">
+    <h2 class="title reveal">the year, in <em>four polaroids</em></h2>
+    <p class="lead reveal">Flip them.</p>
+    <div class="polaroids">
+      <figure class="polaroid reveal p1" role="button" tabindex="0" aria-label="Unlimited madness😎. Flip to read the back.">
+        <div class="flip">
+          <div class="face front"><span class="tape tape-blue"></span><div class="photo ph-pink" data-photo="1"><span>😂</span></div><figcaption>Unlimited madness😎</figcaption></div>
+          <div class="face back"><p>na pichi veshalu baristhu vati lo participate chesinanduku ma dhi meeku thank you chpetundi.</p><small>✦</small></div>
+        </div>
+      </figure>
+      <figure class="polaroid reveal p2" role="button" tabindex="0" aria-label="backbone at every step. Flip to read the back.">
+        <div class="flip">
+          <div class="face front"><span class="tape tape-yellow"></span><div class="photo ph-blue" data-photo="2"><span>💬</span></div><figcaption>backbone at every step.</figcaption></div>
+          <div class="face back"><p>Teeskunna prethi decision lo chesina prethi pani lo silent ga venaka undi support chesinanduku thank u</p><small>✦</small></div>
+        </div>
+      </figure>
+      <figure class="polaroid reveal p3" role="button" tabindex="0" aria-label="Birthday✨. Flip to read the back.">
+        <div class="flip">
+          <div class="face front"><span class="tape tape-pink"></span><div class="photo ph-lav" data-photo="3"><span>🫠</span></div><figcaption>Birthday✨</figcaption></div>
+          <div class="face back"><p>na first best bday celebrations.</p><small>✦</small></div>
+        </div>
+      </figure>
+      <figure class="polaroid reveal p4" role="button" tabindex="0" aria-label="cute. Flip to read the back.">
+        <div class="flip">
+          <div class="face front"><span class="tape tape-blue"></span><div class="photo ph-yellow" data-photo="4"><span>✨</span></div><figcaption>cute</figcaption></div>
+          <div class="face back"><p>nu nadhi chesinantha spl ga cheyleka poya nee bday but definetly 2027 I will try.</p><small>✦</small></div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───────── the friendship receipt ───────── -->
+  <section id="receipt" class="scene">
+    <h2 class="title reveal">your 2026 <em>receipt</em></h2>
+    <p class="lead reveal">Print chey bill vaachi pothadi </p>
+    <button class="btn reveal" id="printBtn">Print my receipt 🧾</button>
+    <div class="receipt-machine reveal">
+      <div class="printer"></div>
+      <div class="receipt-clip" id="receiptClip">
+        <div class="receipt" id="receiptPaper">
+          <p class="r-shop">★ THE FRIENDSHIP STORE ★</p>
+          <p>customer: CHINNA<br>31/12/2026 · order #2026</p>
+          <div class="r-hr"></div>
+          <div class="r-row"><span>smiles caused</span><i></i><b>too many</b></div>
+          <div class="r-row"><span>nonsense heard</span><i></i><b>9,999 hrs</b></div>
+          <div class="r-row"><span>Constant support/span><i></i><b>♾️</b></div>
+          <div class="r-row"><span>Thittadam</span><i></i><b>lost count</b></div>
+          <div class="r-row"><span>times you were right</span><i></i><b>♾️</b></div>
+          <div class="r-row"><span>complaints from me</span><i></i><b>0 </b></div>
+          <div class="r-hr"></div>
+          <div class="r-row r-total"><span>TOTAL</span><i></i><b>PRICELESS</b></div>
+          <p class="r-paid">paid in full, with friendship<br>no refunds. I checked.</p>
+          <div class="barcode"></div>
+          <p class="r-hand">thank you! same time next year</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Scene 4 · a little appreciation ───────── -->
+  <section id="appreciation" class="scene">
+    <div class="award paper reveal">
+      <span class="ribbon">Best Friend of the Year · 2026</span>
+      <h2 class="award-name">Chinna</h2>
+      <p class="award-text">
+        Thanks for tolerating me throughout 2026. Honestly, you deserve an award. So here it is.
+      </p>
+      <p class="award-text">
+         I'm really grateful for your friendship. For the conversations, the support, the laughter
+        and all the little moments that made this year special.
+      </p>
+      <div class="badges">
+        <span class="badge b-pink">certified santa</span>
+        <span class="badge b-lav">Best supporter and cheerleader</span>
+        <span class="badge b-blue">top-tier listener</span>
+        <span class="badge b-yellow">partner in madness</span>
+        <span class="badge b-lav"> irreplaceable</span>
+      </div>
+      <span class="stamp" aria-hidden="true">approved<br>by me</span>
+    </div>
+
+    <div class="scratch-wrap reveal">
+      <p class="lead">There's a confession under here. Scratch it off.</p>
+      <div class="scratch" id="scratch">
+        <p class="scratch-msg">You're my favourite person Chinna.<br><strong></strong></p>
+        <canvas id="scratchCanvas" aria-label="Scratch to reveal a secret message"></canvas>
+      </div>
+      <button class="link-btn" id="scratchSkip">or just peek</button>
+    </div>
+  </section>
+
+  <!-- ───────── the button ───────── -->
+  <section id="danger" class="scene">
+    <div class="danger-sign reveal">
+      <span class="tape"></span>
+      <p>⚠ this button does nothing ⚠</p>
+      <button id="dangerBtn">DO NOT PRESS</button>
+      <small id="dangerNote">seriously. keep scrolling.</small>
+    </div>
+  </section>
+
+  <!-- ───────── Scene 5 · hello 2027 ───────── -->
+  <section id="newyear" class="scene night">
+    <div id="nightStars" aria-hidden="true"></div>
+    <p class="night-lead reveal">And now… the big one.</p>
+
+    <div class="year reveal" id="year" aria-label="2027">
+      <span>2</span><span>0</span><span>2</span><span class="roll"><span class="roll-inner"><span>6</span><span>7</span></span></span>
+    </div>
+
+    <div class="countdown reveal" id="countdown">
+      <div><b id="cdH">00</b><small>hours</small></div>
+      <div><b id="cdM">00</b><small>minutes</small></div>
+      <div><b id="cdS">00</b><small>seconds</small></div>
+    </div>
+    <p class="cd-note reveal" id="cdNote">until 2027 arrives</p>
+
+    <div class="count-big" id="countBig" aria-hidden="true"></div>
+
+    <h2 class="hello" id="hello">HELLO 2027,<br>CHINNA! <span class="emo">✨</span></h2>
+
+    <button class="btn btn-gold reveal" id="launchBtn">Can't wait? Ring it in now 🎆</button>
+
+    <p class="sky-hint after-launch" id="skyHint">tap anywhere in the sky for fireworks ✦ then pop the balloons: <span id="popCount">0</span>/5</p>
+    <div class="wishes" id="wishes">
+      <div class="slot" style="--i:0;--bc:#ff9ebb"><button class="balloon" aria-label="Pop this balloon">🎁</button><div class="wish w1"><span>😊</span><h3>Happiness</h3><p>ee world lo unna anni happiness neek dhakkali becoz u deserve it</p></div></div>
+      <div class="slot" style="--i:1;--bc:#8fc5ff"><button class="balloon" aria-label="Pop this balloon">🎁</button><div class="wish w2"><span>🚀</span><h3>Success</h3><p>nu anukunna goals anni reach aipovali, anukunna wishes anni true avvali.</p></div></div>
+      <div class="slot" style="--i:2;--bc:#8fe0b0"><button class="balloon" aria-label="Pop this balloon">🎁</button><div class="wish w3"><span>🌿</span><h3>Dream</h3><p>anni dreams reality aipovali avvali</p></div></div>
+      <div class="slot" style="--i:4;--bc:#c9a7e8"><button class="balloon" aria-label="Pop this balloon">🎁</button><div class="wish w5"><span>📸</span><h3>Memories</h3><p>2027 chala beautiful memories cheskovali.</p></div></div>
+    </div>
+    <form class="lantern-form after-launch" id="lanternForm">
+      <label for="wishInput" class="sky-hint">Your turn. Whisper a wish for 2027 and let it go.</label>
+      <input id="wishInput" type="text" maxlength="60" autocomplete="off" placeholder="type your wish (nobody else can see it)">
+      <button class="btn btn-gold" type="submit">Release the lantern 🏮</button>
+      <p class="cd-note" id="lanternMsg"></p>
+    </form>
+  </section>
+
+  <!-- ───────── the real 2027 wishes ───────── -->
+  <section id="dear2027" class="scene">
+    <span class="sticker s1" aria-hidden="true">🥳</span>
+    <span class="sticker s2" aria-hidden="true">🏆</span>
+    <h2 class="title reveal">dear 2027, <em>be nice to Chinna</em></h2>
+    <div class="wishpage paper reveal">
+      <span class="tape tape-yellow"></span>
+      <p> I genuinely hope 2027 turns out to be one of the brightest years of your life!</p>
+      <p>May you achieve every single goal you've been working towards. May your dreams  turn into reality and  happiness follow you around .</p>
+      <p>I hope you get success in everything you try, plenty of reasons to smile, good health, unforgettable memories and all the wonderful things you deserve. </p>
+    </div>
+
+    <div class="checklist paper reveal" id="checklist">
+      <h3>2027 checklist <small>(tick them off, make it official)</small></h3>
+      <label><input type="checkbox" data-say="Success: ordered. Delivery expected all year."><span>More success</span></label>
+      <label><input type="checkbox" data-say="Happiness: added to cart. Quantity: maximum."><span>More happiness</span></label>
+      <label><input type="checkbox" data-say="Fewer problems. I can't promise zero. You know yourself."><span>More Memories</span></label>
+      <label><input type="checkbox" data-say="Unlimited fun. I'll personally supervise this one."><span>Unlimited fun</span></label>
+      <label><input type="checkbox" data-say="Become famous. Remember me when you have a manager."><span>Full filling your dreams</span></label>
+      <p class="check-done" id="checkDone"></p>
+    </div>
+
+  </section>
+
+
+  <!-- ───────── one more thing ───────── -->
+  <section id="onemore" class="scene">
+    <h2 class="title reveal">wait. one more thing…</h2>
+    <div class="ask paper reveal" id="ask">
+      <span class="tape tape-blue"></span>
+      <p class="lead">But first, one very serious question:</p>
+      <h3>Best friends in 2027 too?</h3>
+      <div class="ask-btns">
+        <button class="btn" id="yesBtn">Obviously yes 😎</button>
+        <button class="no-btn" id="noBtn">No</button>
+      </div>
+    </div>
+    <p class="lead reveal" id="giftHint">This box only opens for people who collected all four stars.</p>
+
+    <div class="hearts reveal" id="hearts">
+      <a href="#jar" data-k="jar" title="Empty the thank-you jar">★<small>the jar</small></a>
+      <a href="#appreciation" data-k="scratch" title="Scratch the secret">★<small>the secret</small></a>
+      <a href="#newyear" data-k="year" title="Ring in 2027">★<small>2027</small></a>
+      <a href="#ask" data-k="promise" title="Answer the question">★<small>the promise</small></a>
+    </div>
+
+    <button class="gift reveal" id="gift" aria-label="Open the gift">
+      <span class="gift-lid"><span class="bow"></span></span>
+      <span class="gift-body"></span>
+    </button>
+
+    <div class="pass" id="pass">
+      <span class="pass-top">★ official ★</span>
+      <h3>Lifetime Friendship Pass</h3>
+      <p class="pass-name">issued to: <b>Chinna</b></p>
+      <p class="pass-text">Valid for 2027 and every year after it.<br>No expiry. No returns. No exchanges.</p>
+      <p class="pass-ps">Basically, you're stuck with me. 🤝</p>
+    </div>
+
+    <button class="btn" id="finaleBtn" hidden>Okay, ACTUAL last thing 🥳</button>
+
+    <button class="link-btn" id="replay">↺ watch it all again</button>
+    <p class="footer">made with way too much effort, just for you · 31.12.2026</p>
+  </section>
+
+</main>
+
+<!-- ───────── the big finale ───────── -->
+<div id="finale" hidden>
+  <div class="finale-inner">
+    <h2>CHEERS TO 2027,<br>CHINNA! <span class="emo">🥳</span></h2>
+    <p class="f1">Go chase those dreams, achieve those goals, make yourself proud and have the most amazing year ahead!</p>
+    <p class="f2">Thank you for being part of my 2026. Here's to another year of friendship, madness and unforgettable memories!</p>
+    <p class="f3" id="selfDestruct"></p>
+    <div class="finale-btns">
+      <button class="btn btn-gold" id="moreBoom">More fireworks 🎆</button>
+      <button class="link-btn" id="finaleClose">back to the scrapbook</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
