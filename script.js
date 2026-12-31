@@ -532,8 +532,8 @@
       sfx.pop();
       slot.classList.add('popped');
       $('#popCount').textContent = ++popped;
-      if (popped === 5) {
-        setTimeout(() => { sfx.sparkle(); fireworksShow(3000); say('Five wishes, zero terms and conditions. Now make one yourself below.', 7000); }, 500);
+      if (popped === $$('.slot').length) {
+        setTimeout(() => { sfx.sparkle(); fireworksShow(3000); say('All the wishes, zero terms and conditions. Now make one yourself below.', 7000); }, 500);
       }
     });
   });
